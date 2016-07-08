@@ -1,0 +1,7 @@
+ - `m` = Generate a maze.
+ - `1` and `2` = Change between modes 1 and 2.
+ - `Left Click` mode 1 = Place a wall.
+ - `Right Click` mode 1 = Place empty square.
+ - `Left Click` mode 2 = Place start.
+ - `Right Click` mode 2 = Place finish.
+ - `Enter` = Start pathfinding.
